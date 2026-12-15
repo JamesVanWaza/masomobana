@@ -77,11 +77,10 @@
       <p>WEBSITES</p>
       <ul class="no-bullet">
         <li class="zelinks"><a href="https://mikeinghamdesign.com/" target="_blank">Mike Ingham Design <i class="fa-solid fa-link"></i></a></li>
-        <li class="zelinks"><a href="https://skylinedesign.co.ke/" target="_blank">Skyline Design <i class="fa-solid fa-link"></i></a></li>
+        <li class="zelinks"><a href="https://skyline.co.ke/" target="_blank">Skyline Design <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://www.gravitatedesign.com/" target="_blank">Gravitate Design <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://michaelkamuiru.info/" target="_blank">Michael Kamuiru <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://www.oho.com/" target="_blank">OHO Interactive <i class="fa-solid fa-link"></i></a></li>
-        <li class="zelinks"><a href="https://expo.getbootstrap.com/" target="_blank">Bootstrap Expo <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://www.kevinleary.net/" target="_blank">Kevin Leary <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://gravita.co" target="_blank">Gravita <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://creativitykills.co/" target="_blank">Creativity Skills <i class="fa-solid fa-link"></i></a></li>
@@ -91,13 +90,13 @@
 
   <section class="row">
     <article class="col-lg-3 col-md-6 col-sm-12 ">
-        <p>CODE</p>
-        <ul class="no-bullet">
-          <li class="zelinks"><a href="https://css-tricks.com/" target="_blank">CSS Tricks <i class="fa-solid fa-link"></i></a></li>
-          <li class="zelinks"><a href="http://emmet.io/" target="_blank">Emmet <i class="fa-solid fa-link"></i></a></li>
-          <li class="zelinks"><a href="https://devhints.io/" target="_blank">Cheat Sheets <i class="fa-solid fa-link"></i></a></li>
-          <li class="zelinks"><a href="https://getwaves.io">Get Waves <i class="fa-solid fa-link"></i></a></li>
-        </ul>
+      <p>CODE</p>
+      <ul class="no-bullet">
+        <li class="zelinks"><a href="https://css-tricks.com/" target="_blank">CSS Tricks <i class="fa-solid fa-link"></i></a></li>
+        <li class="zelinks"><a href="http://emmet.io/" target="_blank">Emmet <i class="fa-solid fa-link"></i></a></li>
+        <li class="zelinks"><a href="https://devhints.io/" target="_blank">Cheat Sheets <i class="fa-solid fa-link"></i></a></li>
+        <li class="zelinks"><a href="https://getwaves.io">Get Waves <i class="fa-solid fa-link"></i></a></li>
+      </ul>
     </article>
 
     <article class="col-lg-3 col-md-6 col-sm-6">
@@ -110,7 +109,7 @@
     <article class="col-lg-3 col-md-6 col-sm-6">
       <p>TESTING RESPONSIVE DESIGNS</p>
       <ul class="no-bullet">
-        <li class="zelinks"><a href="http://browserstack.com" target="_blank">Browser Stack <i class="fa-solid fa-link"></i></a></li>
+        <li class="zelinks"><a href="https://browserstack.com" target="_blank">Browser Stack <i class="fa-solid fa-link"></i></a></li>
       </ul>
     </article>
 
