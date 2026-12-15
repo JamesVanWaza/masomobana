@@ -21,6 +21,8 @@
     <h3>December 15, 2026 18:04</h3>
     <p>In the index page, added https to the browserstack link, changed skylinedesign to skyline</p>
     <p>Removed the bootstrap expo link from the index page as it has been deprecated, added a new link to skyline design</p>
+    <p>In the index page, added a target="_blank" attribute to getwaves.io</p>
+    <p>Removed the get skeleton and responsive navigation links from the index page as they dont have https</p>
 </article>
 </div>
 

@@ -95,7 +95,7 @@
         <li class="zelinks"><a href="https://css-tricks.com/" target="_blank">CSS Tricks <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="http://emmet.io/" target="_blank">Emmet <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://devhints.io/" target="_blank">Cheat Sheets <i class="fa-solid fa-link"></i></a></li>
-        <li class="zelinks"><a href="https://getwaves.io">Get Waves <i class="fa-solid fa-link"></i></a></li>
+        <li class="zelinks"><a href="https://getwaves.io" target="_blank">Get Waves <i class="fa-solid fa-link"></i></a></li>
       </ul>
     </article>
 
@@ -118,8 +118,6 @@
       <ul class="no-bullet">
         <li class="zelinks"><a href="https://www.bairesdev.com/tools/responsive-grid/" target="_blank">Responsive Grid System <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://html5boilerplate.com/" target="_blank">HTML5 Boilerplate <i class="fa-solid fa-link"></i></a></li>
-        <li class="zelinks"><a href="http://getskeleton.com/" target="_blank">Get Skeleton <i class="fa-solid fa-link"></i></a></li>
-        <li class="zelinks"><a href="http://responsive-nav.com" target="_blank">Responsive Navigation <i class="fa-solid fa-link"></i></a></li>
       </ul>
     </article>
   </section>
@@ -134,7 +132,7 @@
         <li class="zelinks"><a href="https://jointswp.com" target="_blank">Joints WP <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://themble.com/bones" target="_blank">Themble Bones <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://themify.me/themes/basic" target="_blank">Themify <i class="fa-solid fa-link"></i></a></li>
-        <li class="zelinks"><a href="https://understrap.com" target="_blank">Understrap <i class="fa-solid fa-link"></i></a></li>
+        <li class="zelinks"><a href="https://hdc.net/understrap" target="_blank">Understrap <i class="fa-solid fa-link"></i></a></li>
       </ul>
     </article>
 
@@ -144,8 +142,7 @@
         <li class="zelinks"><a href="https://picsum.photos/" target="_blank">Picsum Photos <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://gratisography.com" target="_blank">Gratisography <i class="fa-solid fa-link"></i></a></li>
         <li class="zelinks"><a href="https://nos.twnsnd.co" target="_blank">New Old Stock <i class="fa-solid fa-link"></i></a></li>
-        <li class="zelinks"><a href="https://getrefe.tumblr.com" target="_blank">Free Refe Mobile Photos <i class="fa-solid fa-link"></i></a></li>
-        <li class="zelinks"><a href="https://www.manypixels.co/gallery" target="_blank">Many Pixels <i class="fa-solid fa-link"></i></a></li>
+        <li class="zelinks"><a href="https://pixels.market/" target="_blank">Pixels Market <i class="fa-solid fa-link"></i></a></li>
 
       </ul>
     </article>

@@ -11,9 +11,9 @@
 			</a>
 
 			<ul class="nav nav-pills">
-				<li class="nav-item"><a href="#" class="nav-link active" aria-current="page">Home</a></li>
+				<li class="nav-item"><a href="index.php" class="nav-link active" aria-current="page">Home</a></li>
 				<li class="nav-item"><a href="changelog.php" class="nav-link">Changelog</a></li>
-				<li class="nav-item"><a href="#" class="nav-link">Pricing</a></li>
+				<li class="nav-item"><a href="git.php" class="nav-link">Git</a></li>
 				<li class="nav-item"><a href="#" class="nav-link">FAQs</a></li>
 				<li class="nav-item"><a href="#" class="nav-link">About</a></li>
 			</ul>
